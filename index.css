@@ -1,0 +1,49 @@
+/* Whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightyellow;
+  margin: 0;
+  text-align: center;
+}
+
+/* Top heading area */
+header {
+  background-color: maroon;
+  color: white;
+  padding: 20px;
+}
+
+/* Links */
+nav a {
+  color: yellow;
+  margin: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  margin: 4px;
+  cursor: pointer;
+}
+
+/* Place boxes */
+article {
+  background-color: white;
+  border: 2px solid maroon;
+  border-radius: 10px;
+  margin: 15px;
+  padding: 10px;
+}
+
+/* Food list */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Bottom */
+footer {
+  background-color: black;
+  color: white;
+  padding: 15px;
+}

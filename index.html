@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kolhapur Tourism</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <header>
+    <h1>Come to Kolhapur</h1>
+    <p>Temples, forts, a lakeside evening and food with a kick.</p>
+    <nav>
+      <a href="#places">Places</a>
+      <a href="#food">Food</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="places">
+      <h2>Places to visit</h2>
+      <div class="filters">
+        <button data-type="all" aria-pressed="true">All</button>
+        <button data-type="temple" aria-pressed="false">Temples</button>
+        <button data-type="fort" aria-pressed="false">Forts</button>
+        <button data-type="nature" aria-pressed="false">Lake</button>
+      </div>
+      <article data-type="temple">
+        <h3>Mahalaxmi (Ambabai) Temple</h3>
+        <p>A famous old temple in the heart of the city.</p>
+      </article>
+      <article data-type="nature">
+        <h3>Rankala Lake</h3>
+        <p>Go in the evening for a walk, snacks and the sunset.</p>
+      </article>
+      <article data-type="fort">
+        <h3>Panhala Fort</h3>
+        <p>A hill fort about 20 km away, closely linked with Shivaji Maharaj.</p>
+      </article>
+      <article data-type="temple">
+        <h3>Jyotiba Temple</h3>
+        <p>A hilltop temple known for its pink gulal celebrations.</p>
+      </article>
+    </section>
+
+    <section id="food">
+      <h2>What to eat</h2>
+      <ul>
+        <li>Kolhapuri misal</li>
+        <li>Tambda rassa and pandhra rassa</li>
+        <li>Kolhapuri bhadang</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Made by Krushnal</footer>
+  <script src="./index.js"></script>
+</body>
+</html>
